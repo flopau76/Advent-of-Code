@@ -1,0 +1,1 @@
+This is my attempt as solving advent of code in R, a language I am starting to learn
